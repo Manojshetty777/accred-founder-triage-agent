@@ -1,0 +1,17 @@
+Company: QuickKart
+
+Sector: Quick Commerce
+
+Stage: Seed
+
+Ask Amount: ₹5 Crore
+
+Traction:
+- 20,000 monthly users
+- ₹15 lakh monthly revenue
+- 25% month-on-month growth
+
+Risks:
+- High cash burn
+- Competition from Blinkit
+- Limited geographic presence
